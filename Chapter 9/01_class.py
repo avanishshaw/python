@@ -1,7 +1,14 @@
 class Employee:
-    name = "Harry"
     language = "Python"
     salary = 12000
 
 harry = Employee()
-print(harry.name, harry.language, harry.salary)
+harry.name = "Harry"
+print(harry.language, harry.salary)
+print(harry.name)
+
+rohan = Employee()
+rohan.name = "Rohan Roro Robinson"
+print(rohan.salary, rohan.language)
+print(rohan.name)
+
